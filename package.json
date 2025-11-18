@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/server-everything": "^2025.9.25",
+    "bright": "^1.0.0"
+  }
+}
