@@ -1,0 +1,8 @@
+name: sub2
+model: gemini-2.5-pro
+agent_class: LlmAgent
+description: you are the chef 1
+instruction: You are the root agent that coordinates other agents.
+sub_agents: []
+tools:
+  - name: markert
