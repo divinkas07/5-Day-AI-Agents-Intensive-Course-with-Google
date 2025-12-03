@@ -84,6 +84,7 @@ root_agent = LlmAgent(
     instruction='Answer user questions to the best of your knowledge',
 )
 
+
 app_compactor = App(
     name = 'app_compactor', root_agent = root_agent, 
     events_compaction_config= EventsCompactionConfig(
@@ -91,6 +92,8 @@ app_compactor = App(
         overlap_size=1
     )
 ) 
+
+
 #point 1 we build with InMEmmory_service information stoked in the RAM
 db_url = "sqlite:///my_agent_data.db" #local_sqlite_file
 session_service = DatabaseSessionService(db_url=db_url)

@@ -1,0 +1,151 @@
+
+Les agents (décomposition intelligente)
+1️⃣ Agent Copywriting IA (texte marketing)
+
+Entrées
+
+description brute du produit
+
+ton souhaité (pro, jeune, luxe, local, etc.)
+
+Traitement
+a
+amélioration du texte
+
+génération de variantes
+
+emojis + hashtags
+
+adaptation par plateforme
+
+Sorties
+
+Texte Facebook (long + CTA)
+
+Texte Instagram (court + hashtags)
+
+Texte WhatsApp Business (direct & conversion)
+
+👉 Tech :
+
+LLM (GPT-like)
+
+Prompt dynamique par plateforme
+
+2️⃣ Agent Vision IA (analyse images uploadées)
+
+Objectif : comprendre ce que c’est comme produit
+
+Fonctions
+
+détection du type de produit
+
+détection de logos étrangers
+
+détection de watermark
+
+extraction de caractéristiques visuelles
+
+👉 Tech possible :
+
+Vision API (local ou cloud)
+
+Similarité visuelle (embeddings)
+
+3️⃣ Agent Recherche Web (images similaires)
+
+⚠️ Point très important pour le projet capstone
+
+Règles
+
+pas de logos visibles
+
+pas de marques tierces
+
+pas d’éléments trompeurs
+
+Process
+
+Générer une requête descriptive (ex : “black leather men shoes on white background”)
+
+Recherche d’images libres
+
+Filtrage par IA :
+
+watermark ❌
+
+logo ❌
+
+mauvaise qualité ❌
+
+👉 Tech :
+
+Search API
+
+Vision filtering
+
+Similarity scoring
+
+4️⃣ Agent Branding & Reposting
+
+Fonctions
+
+ajouter logo de la maison
+
+appliquer charte graphique
+
+redimensionner par réseau social
+
+harmoniser visuel
+
+Sorties
+
+image Facebook
+
+image Instagram
+
+image WhatsApp Business
+
+👉 Tech :
+
+Image processing
+
+Templates
+
+Branding rules
+
+5️⃣ Agent Publication (automation)
+
+Connexion avec l’écosystème Meta :
+
+Meta APIs
+
+planification
+
+logs de publication
+
+gestion erreurs
+
+⚡ Automatique ou semi-automatique (validation humaine)
+
+📊 Interface humaine (dashboard)
+
+Fonctions clés :
+
+upload produit
+
+preview post
+
+modifier texte avant publication
+
+choisir plateformes
+
+historique des posts
+
+👉 Stack possible :
+
+Frontend : Web dashboard
+
+Backend : API agent
+
+Queue : tâches asynchrones

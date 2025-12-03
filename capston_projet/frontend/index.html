@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Automation Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Marketing Automation Agents</h1>
+            <p>Orchestrate your marketing content with AI</p>
+        </header>
+        
+        <main>
+            <section id="upload-section">
+                <h2>1. Upload Product</h2>
+                <form id="product-form">
+                    <div class="form-group">
+                        <label for="product-desc">Description du produit</label>
+                        <textarea id="product-desc" name="description" rows="4" placeholder="Ex: Chaussures en cuir noir pour homme..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product-tone">Ton souhaité</label>
+                        <select id="product-tone" name="tone">
+                            <option value="pro">Professionnel</option>
+                            <option value="jeune">Jeune & Dynamique</option>
+                            <option value="luxe">Luxe & Élégance</option>
+                            <option value="local">Local & Authentique</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product-image">Image du produit (Optionnel)</label>
+                        <input type="file" id="product-image" name="image" accept="image/*">
+                    </div>
+
+                    <button type="submit" class="btn-primary">Lancer les Agents</button>
+                </form>
+            </section>
+
+            <section id="results-section" class="hidden">
+                <h2>Résultats</h2>
+                <div id="agent-status">
+                    <!-- Status updates will go here -->
+                </div>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <h3>Copywriting</h3>
+                        <div id="copy-result"></div>
+                    </div>
+                    <div class="result-card">
+                        <h3>Vision / Recherche</h3>
+                        <div id="vision-result"></div>
+                    </div>
+                    <div class="result-card">
+                        <h3>Branding</h3>
+                        <div id="branding-result"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
